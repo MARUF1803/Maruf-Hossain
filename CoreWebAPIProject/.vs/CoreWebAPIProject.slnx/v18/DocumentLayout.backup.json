@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CoreAPI\\CoreWebAPIProject\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\models\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\models\\saledetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\models\\salemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\models\\salemaster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\controllers\\salecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\datacontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\datacontext\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Migrations\\20251206052450_CreateSalesTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CoreWebAPIProject\\Migrations\\20251206052450_CreateSalesTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Migrations\\20251206052037_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CoreWebAPIProject\\Migrations\\20251206052037_InitialMigration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|e:\\coreapi\\corewebapiproject\\corewebapiproject\\corewebapiproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1274DCD5-DDCA-D4D4-10CD-36C6AA56F6A4}|CoreWebAPIProject\\CoreWebAPIProject.csproj|solutionrelative:corewebapiproject\\corewebapiproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "20251206052450_CreateSalesTables.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Migrations\\20251206052450_CreateSalesTables.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\Migrations\\20251206052450_CreateSalesTables.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Migrations\\20251206052450_CreateSalesTables.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\Migrations\\20251206052450_CreateSalesTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:24:50.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SaleMaster.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Models\\SaleMaster.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\Models\\SaleMaster.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Models\\SaleMaster.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\Models\\SaleMaster.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:33:35.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SaleDetail.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Models\\SaleDetail.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\Models\\SaleDetail.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Models\\SaleDetail.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\Models\\SaleDetail.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:35:10.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SaleController.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Controllers\\SaleController.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\Controllers\\SaleController.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Controllers\\SaleController.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\Controllers\\SaleController.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwCsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T07:02:40.846Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Program.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\Program.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Program.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\Program.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:55:30.739Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDBContext.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\DataContext\\AppDBContext.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\DataContext\\AppDBContext.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\DataContext\\AppDBContext.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\DataContext\\AppDBContext.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA4wBIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-04T06:29:17.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "20251206052037_InitialMigration.cs",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Migrations\\20251206052037_InitialMigration.cs",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\Migrations\\20251206052037_InitialMigration.cs",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\Migrations\\20251206052037_InitialMigration.cs",
+              "RelativeToolTip": "CoreWebAPIProject\\Migrations\\20251206052037_InitialMigration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T05:20:38.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\appsettings.json",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\appsettings.json",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\appsettings.json",
+              "RelativeToolTip": "CoreWebAPIProject\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-04T05:05:49.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CoreWebAPIProject.csproj",
+              "DocumentMoniker": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\CoreWebAPIProject.csproj",
+              "RelativeDocumentMoniker": "CoreWebAPIProject\\CoreWebAPIProject.csproj",
+              "ToolTip": "E:\\CoreAPI\\CoreWebAPIProject\\CoreWebAPIProject\\CoreWebAPIProject.csproj",
+              "RelativeToolTip": "CoreWebAPIProject\\CoreWebAPIProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-04T06:27:07.187Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
